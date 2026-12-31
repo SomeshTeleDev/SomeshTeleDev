@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://stable-github-profile-trophy.vercel.app/?username=someshteledev&theme=darkhub&no-frame=true&margin-w=8&column=7" alt="someshteledev trophies" />
+    <img src="https://github-trophies.vercel.app/?username=someshteledev&theme=darkhub&no-frame=true&margin-w=8&column=7" alt="someshteledev trophies" />
   </a>
 </p>
 
