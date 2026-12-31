@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Somesh Tele</h1>
-<h3 align="center">A Passionate Full Stack Developer from India 🇮🇳</h3>
+<h3 align="center">A Passionate Full Stack Developer from India</h3>
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=someshteledev&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="someshteledev trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=someshteledev&theme=darkhub&no-frame=true&margin-w=8&column=7" alt="someshteledev trophies" />
   </a>
 </p>
 
@@ -34,12 +34,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=someshteledev&show_icons=true&theme=onedark&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=someshteledev&layout=compact&theme=onedark&hide_border=true&langs_count=8" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=someshteledev&show_icons=true&theme=dark&hide_border=true&cache_seconds=1800" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=someshteledev&layout=compact&theme=dark&hide_border=true&langs_count=8&cache_seconds=1800" alt="Top languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=someshteledev&theme=onedark&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=someshteledev&theme=dark&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -53,7 +53,7 @@
   <a href="https://instagram.com/someshbuilds" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://www.youtube.com/c/@someshbuilds" target="_blank">
+  <a href="https://www.youtube.com/@someshbuilds" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
 </p>
